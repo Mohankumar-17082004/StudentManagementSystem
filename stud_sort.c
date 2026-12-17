@@ -1,5 +1,6 @@
 #include <stdio.h>
 #include <string.h>
+#include<strings.h>
 #include "stud.h"
 
 extern struct student *head;
@@ -33,7 +34,7 @@ void sort_student()
 
             if(choice == 1)
             {
-                if(strcmp(temp->name, nextnode->name) > 0)
+                if(strcasecmp(temp->name, nextnode->name) > 0)
                     swap = 1;
             }
             else if(choice == 2)

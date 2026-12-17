@@ -49,7 +49,7 @@ void add_student()
 
     do
 {
-    printf("Enter Percentage (0-100): ");
+    printf("Enter Percentage : ");
     scanf("%f", &newnode->percentage);
 
     if(newnode->percentage < 0 || newnode->percentage > 100)
